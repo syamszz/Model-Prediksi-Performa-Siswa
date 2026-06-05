@@ -23,6 +23,7 @@ Proyek ini bertujuan untuk menganalisis data historis siswa guna memetakan karak
 * **Dataset:** Students Performance in Exams (Kaggle).
 * **Fokus Model:** Model klasifikasi *multi-class* (Rendah, Sedang, Tinggi). Istilah "Kelulusan" dihindari untuk mencegah ambiguitas standar penilaian institusi.
 * **Ketentuan Akademik:** Proyek mematuhi rubrik Tugas Besar Mata Kuliah Penambangan Data yang mewajibkan implementasi metodologi CRISP-DM dan penggunaan algoritma K-Means, Logistic Regression, serta Naive Bayes.
+* **Ketentuan Akademik:** 
 
 ---
 
